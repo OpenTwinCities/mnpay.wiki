@@ -1,5 +1,22 @@
-# Governments #
+# Sample Email #
+Currently testing this message out with Cook and Lake County.
 
+---
+
+Hi,
+
+I'm writing to request a cost estimate for the following pieces of information for all former and current `<entity_name>` employees not excluded under M.S. 13.46 sub 5 or sub 5a for all years that it is readily available.
+- name
+- employee identification number
+- actual gross salary
+- job title
+- job description
+- date of first and last employment
+- dept/division to which they report
+
+---
+
+# Governments #
 ## State entities ##
 | Entity              |  Name   | Phone number | Website |  Notes |
 | ------------------- |:-------:| :-----------: | :------: | :----: |
