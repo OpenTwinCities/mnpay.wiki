@@ -1,11 +1,13 @@
-# Sample Email #
-Currently testing this message out with Cook and Lake County.
+# How do we get data? #
+[Minnesota statutes chapter 13](https://www.revisor.mn.gov/statutes/?id=13) makes Government data public unless there is a good reason for it to be private. In [13.43](https://www.revisor.mn.gov/statutes/?id=13.43) it addresses personnel data specifically, declaring information such as name, salary, job title and more to be public.
 
----
+Because of this law all we need to do is ask the right person, called the [responsible authority](https://www.revisor.mn.gov/statutes/?id=13.05). All government entities need to have one, it's just a matter of finding them. 
+
+# Sample Email #
 
 Hi,
 
-I'm writing to request a cost estimate for the following pieces of information for all former and current `<entity_name>` employees not excluded under M.S. 13.43 sub 5 or sub 5a for all years that it is readily available.
+I'm writing to request a cost estimate for electronic copies of the following pieces of information for all former and current `<entity_name>` employees not excluded under M.S. 13.43 sub 5 or sub 5a for all years that it is readily available.
 - name
 - employee identification number
 - actual gross salary
@@ -14,9 +16,25 @@ I'm writing to request a cost estimate for the following pieces of information f
 - date of first and last employment
 - dept/division to which they report
 
----
+# Priority list #
+Please make a note if you have contacted any of these government entities.
+- Minnesota Senate
+- Minnesota House
+- Ramsey County
+- Anoka County
+- Hennepin County
+- Dakota County
+- Metropolitan Council
+- City of Minneapolis
+- City of Saint Paul
+- University of Minnesota
+- City of Rochester
+- City of Bloomington
+- City of Duluth
+- City of Brooklyn Park
+- City of Plymouth
 
-# Governments #
+# Contact info #
 ## State entities ##
 | Entity              |  Name   | Phone number | Website |  Notes |
 | ------------------- |:-------:| :-----------: | :------: | :----: |
