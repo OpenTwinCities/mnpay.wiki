@@ -7,7 +7,7 @@ Because of this law all we need to do is ask the right person, called the [respo
 
 Hi,
 
-I'm writing to request a cost estimate for electronic copies of the following pieces of information for all former and current `<entity_name>` employees not excluded under M.S. 13.43 sub 5 or sub 5a for all years that it is readily available.
+I'm writing to request electronic copies of the following pieces of information for all former and current `<entity_name>` employees not excluded under M.S. 13.43 sub 5 or sub 5a for all years that it is readily available.
 - name
 - employee identification number
 - actual gross salary
@@ -15,6 +15,12 @@ I'm writing to request a cost estimate for electronic copies of the following pi
 - job description
 - date of first and last employment
 - dept/division to which they report
+
+Prior to filling this, please inform me of approximate costs that may be incurred.
+
+Thanks!
+
+`<name>`
 
 # Priority list #
 Please make a note if you have contacted any of these government entities.
