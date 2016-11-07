@@ -15,3 +15,6 @@ Got a response back from Molly Hicken (molly.hicken@co.cook.mn.us) with Jeff Cad
 
 # Lake County #
 Sent a data request to Cammie Young (cammie.young@co.lake.mn.us) on 2016-11-7. There was no one clear person to contact so this may involve some bouncing around to get the correct person.
+
+# St. Louis County #
+Sent a data request to James Gottschald (gottschaldj@stlouiscountymn.gov) on 2016-11-7. He is who they have down under "Human Resources" so probably an okay place to start.
