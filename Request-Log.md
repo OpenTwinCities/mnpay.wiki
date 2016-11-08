@@ -16,5 +16,7 @@ Got a response back from Molly Hicken (molly.hicken@co.cook.mn.us) with Jeff Cad
 # Lake County #
 Sent a data request to Cammie Young (cammie.young@co.lake.mn.us) on 2016-11-7. There was no one clear person to contact so this may involve some bouncing around to get the correct person.
 
+Got bounced over to Laura Auron (Laura.Auron@co.lake.mn.us), the Lake County Attorney on 2016-11-8. She asked for clarification on on what I meant by "readily available" for years of records. I responded indicating that if the year was archived in a manner that took more than 10 minutes to return it to a working form not to bother with it. She seemed to think that helped and sent the request on to human resources.
+
 # St. Louis County #
 Sent a data request to James Gottschald (gottschaldj@stlouiscountymn.gov) on 2016-11-7. He is who they have down under "Human Resources" so probably an okay place to start.
