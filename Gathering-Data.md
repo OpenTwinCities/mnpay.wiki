@@ -26,7 +26,7 @@ Thanks!
 `<name>`
 
 # Priority list #
-Please make a note if you have contacted any of these government entities.
+Please make a note in the [Request Log](https://github.com/OpenTwinCities/mnwages/wiki/Request-Log) if you have contacted any of these government entities.
 - Minnesota Senate
 - Minnesota House
 - Ramsey County
