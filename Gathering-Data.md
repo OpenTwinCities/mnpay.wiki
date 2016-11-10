@@ -12,9 +12,10 @@ I'm writing to request electronic copies of the following pieces of information 
 - employee identification number
 - actual gross salary
 - job title
-- job description
-- date of first and last employment
 - dept/division to which they report
+- job description, if easily available
+- date of first and last employment, if easily available
+
 
 Prior to filling this, please inform me of approximate costs that may be incurred.
 
