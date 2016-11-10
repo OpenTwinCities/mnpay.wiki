@@ -5,6 +5,8 @@ Because of this law all we need to do is ask the right person, called the [respo
 
 # Sample Email #
 
+Subject: Personnel Data Request
+
 Hi,
 
 I'm writing to request electronic copies of the following pieces of information for all former and current `<entity_name>` employees not excluded under M.S. 13.43 sub 5 or sub 5a for all years that it is readily available.
