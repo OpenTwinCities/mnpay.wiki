@@ -8,6 +8,8 @@ Sent an email out to Rick Hodsdon (rick.hodsdon@co.washington.mn.us) on Nov 5.
 
 Got an email back later on Nov 5 indicating I had cited the wrong piece of legislation (M.S. 13.46 when I should have been citing M.S. 13.43. Responded indicating that he was correct and clarified that I wanted electronic copies of the data.
 
+Email from Rick Hodson on 2016-11-10. He is working with various parts of the county (payroll and personnel) to find how to best process the request. I replied back indicating that job description and first-and-last date of employment can be excluded if it would expedite the request.
+
 # Cook County #
 Sent a data request to Cook County through a form on their website on 2016-11-05.
 
@@ -20,3 +22,5 @@ Got bounced over to Laura Auron (Laura.Auron@co.lake.mn.us), the Lake County Att
 
 # St. Louis County #
 Sent a data request to James Gottschald (gottschaldj@stlouiscountymn.gov) on 2016-11-7. He is who they have down under "Human Resources" so probably an okay place to start.
+
+Got a response on 2016-11-10. He had met with his staff and had some preliminary cost estimates and that he wanted me to call him. I attempted to call him twice in the morning that day, but was unable to get a response. I followed up with an email asking for a specific time that he would be available. 
