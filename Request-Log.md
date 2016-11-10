@@ -24,3 +24,6 @@ Got bounced over to Laura Auron (Laura.Auron@co.lake.mn.us), the Lake County Att
 Sent a data request to James Gottschald (gottschaldj@stlouiscountymn.gov) on 2016-11-7. He is who they have down under "Human Resources" so probably an okay place to start.
 
 Got a response on 2016-11-10. He had met with his staff and had some preliminary cost estimates and that he wanted me to call him. I attempted to call him twice in the morning that day, but was unable to get a response. I followed up with an email asking for a specific time that he would be available. 
+
+# City of Rochester #
+Filled out a contact form for the City of Rochester City Clerk, Aaron Reeves on 2016-11-10. I found documentation that the City of Rochester designated the City Clerk as the responsible authority. 
