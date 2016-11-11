@@ -26,7 +26,7 @@ Sent a data request to James Gottschald (gottschaldj@stlouiscountymn.gov) on 201
 Got a response on 2016-11-10. He had met with his staff and had some preliminary cost estimates and that he wanted me to call him. I attempted to call him twice in the morning that day, but was unable to get a response. I followed up with an email asking for a specific time that he would be available. 
 
 # City of Rochester #
-Filled out a contact form for the City of Rochester City Clerk, Aaron Reeves on 2016-11-10. I found documentation that the City of Rochester designated the City Clerk as the responsible authority. 
+Filled out a contact form for the City of Rochester City Clerk, Aaron Reeves on 2016-11-10. I found documentation that the City of Rochester designated the City Clerk as the responsible authority. I received a response stating that the request was too broad because it would cover thousands of employees and would take months. I responded that I believed that an electronic payroll system and HR records should be easily accessible, and that job descriptions, first and last hire dates and records not stored electronically could be omitted.
 
 # Olmsted County #
 Emailed Olmsted County Human Resources at humanresources@co.olmsted.mn.us on 2016-11-10.
