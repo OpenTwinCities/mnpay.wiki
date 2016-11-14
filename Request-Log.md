@@ -34,5 +34,7 @@ He responded on 2016-11-11. He believes that the W-2 workflow will get something
 # City of Rochester #
 Filled out a contact form for the City of Rochester City Clerk, Aaron Reeves on 2016-11-10. I found documentation that the City of Rochester designated the City Clerk as the responsible authority. I received a response stating that the request was too broad because it would cover thousands of employees and would take months. I responded that I believed that an electronic payroll system and HR records should be easily accessible, and that job descriptions, first and last hire dates and records not stored electronically could be omitted.
 
+11/14/16: Aaron Reeves replied saying that the data is in several different software systems in various formats, and only name, title and salary would be relatively simple and he would be willing to get me a cost estimate. I called him at 507-328-2911 and left a message asking for more clarification on the systems they use and the data that is easily available.
+
 # Olmsted County #
-Emailed Olmsted County Human Resources at humanresources@co.olmsted.mn.us on 2016-11-10.
+Emailed Olmsted County Human Resources at humanresources@co.olmsted.mn.us on 2016-11-10. 
