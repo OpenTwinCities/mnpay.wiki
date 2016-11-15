@@ -49,3 +49,6 @@ Emailed Olmsted County Human Resources at humanresources@co.olmsted.mn.us on 201
 2016/11/14: Emailed the County Attourney at county.attorney@co.olmsted.mn.us.
 
 2016/11/15: Email from David Mueller, Director of Intergovernmental Relations/Data Practices/Organizational Development (mueller.dave@co.olmsted.mn.us) stating that Human Resources received my request and will be in contact with me about the costs and timeline of my request.
+
+# City of Saint Paul #
+I'm trying out a more *pro bono publico* approach with Saint Paul. Rather than submitting a chapter 13 request, I sent an appeal to Ashley Aram (ashley.aram@ci.stpaul.mn.us) to release the data and make it public by default. This request was bounced back notifying that she would be out from Nov 11 to Nov 27 and redirecting to Tonya Tennessen (Tonya.Tennessen@ci.stpaul.mn.us). I then resent the same email to Tonya.
