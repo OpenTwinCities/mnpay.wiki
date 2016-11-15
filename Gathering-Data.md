@@ -5,7 +5,26 @@ Because of this law all we need to do is ask the right person, called the [respo
 
 # Sample Email #
 
-Subject: Personnel Data Request
+## Positive approach ##
+**Target:** Specifically focus on those that have the authority to make these decisions for themselves. The public relations contact point or elected officials would be good focus. We are not making a chapter 13 request here, we asking them to make it available to us because they think it should be available.
+
+**Subject:** `<entity_name>`'s role in government transparency
+
+Hi `<their_name>`,
+
+My name is `<your_name>`. I'm `<your_role` at [mnpay.org](http://www.mnpay.org/), an [Open Twin Cities](http://www.opentwincities.org/) project. We are a group dedicated to civic technology and government transparency in Minnesota. As I'm sure you know government personnel payroll data is considered public by the Minnesota Government Practices Act. Unfortunately, if the public actually wants to see it they often need to submit a Chapter 13 request. This is onerous, time consuming, and confrontational for both the person asking and the entity filling the request. We are gathering these data sets together and hosting them in a searchable format online at mnpay.org with the goal of better serving the citizens of Minnesota.
+
+`<entity_name>` strives to be a leader in `<the_ways_they_lead>` across Minnesota and now we are asking you to lead once more. We are asking you to release this data set and make it public by default. The state of Minnesota has already started doing this, making their records from 2011 to 2015 [easily downloadable online](https://mn.gov/mmb/transparency-mn/payrolldata.jsp). If you provide us with the data, we will host it, making it available for all.
+
+We believe it is critical that these records be open and accessible to the public. They serve both to further government accountability, and to show the government's commitment to fair wages.
+
+Can we count on `<entity_name>` to be a leader here?
+
+`<your_name>`
+
+## Fall back approach ##
+
+**Subject:** Personnel Data Request
 
 Hi,
 
