@@ -41,3 +41,4 @@ Filled out a contact form for the City of Rochester City Clerk, Aaron Reeves on 
 # Olmsted County #
 Emailed Olmsted County Human Resources at humanresources@co.olmsted.mn.us on 2016/11/10. 
 2016/11/14: Emailed the County Attourney at county.attorney@co.olmsted.mn.us.
+2016/11/15: Email from David Mueller, Director of Intergovernmental Relations/Data Practices/Organizational Development (mueller.dave@co.olmsted.mn.us) stating that Human Resources received my request and will be in contact with me about the costs and timeline of my request.
