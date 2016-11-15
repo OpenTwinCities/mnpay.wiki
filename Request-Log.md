@@ -31,6 +31,8 @@ Got a response on 2016-11-11. They are using a payroll system called ePersonalit
 
 He responded on 2016-11-11. He believes that the W-2 workflow will get something other than gross annual salary and may actually take more time. He also thinks that omitting anyone that did not work until the end of the year will drop the time down to 1 hour per year. This still seems far too long, but is better than before. I responded asking him how much the hourly wage would be and he told me that he would get back to me on Monday (2016-11-14) with that information.
 
+He got back to me on 2016-11-14 claiming that the hourly rate was going to be $62.48. I responded asking if this was the genuine lowest rate the the minimally qualified employee to retrieve this information, pointing out  [Advisory Opinion 04-056](http://www.ipad.state.mn.us/opinions/2004/04056.html).
+
 # City of Rochester #
 Filled out a contact form for the City of Rochester City Clerk, Aaron Reeves on 2016/11/10. I found documentation that the City of Rochester designated the City Clerk as the responsible authority. I received a response stating that the request was too broad because it would cover thousands of employees and would take months. I responded that I believed that an electronic payroll system and HR records should be easily accessible, and that job descriptions, first and last hire dates and records not stored electronically could be omitted.
 
