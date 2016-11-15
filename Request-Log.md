@@ -36,6 +36,8 @@ He responded on 2016-11-11. He believes that the W-2 workflow will get something
 
 He got back to me on 2016-11-14 claiming that the hourly rate was going to be $62.48. I responded asking if this was the genuine lowest rate the the minimally qualified employee to retrieve this information, pointing out  [Advisory Opinion 04-056](http://www.ipad.state.mn.us/opinions/2004/04056.html).
 
+On 2016-11-15 he responded indicating that they were aware of the advisory opinion. He believes that the cost is appropriate and that the task is complex enough that the HR staff supervisor needs to do the work. Another employee could be assigned ($33.21/hour) but then it would take longer. I responded expressing my skepticism at the difficulty of this task given that they have an SQL database and asking to either be sent the database schema or find a time to come by and inspect it.
+
 # City of Rochester #
 Filled out a contact form for the City of Rochester City Clerk, Aaron Reeves on 2016/11/10. I found documentation that the City of Rochester designated the City Clerk as the responsible authority. I received a response stating that the request was too broad because it would cover thousands of employees and would take months. I responded that I believed that an electronic payroll system and HR records should be easily accessible, and that job descriptions, first and last hire dates and records not stored electronically could be omitted.
 
