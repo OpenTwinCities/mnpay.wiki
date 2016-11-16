@@ -10,6 +10,8 @@ Got an email back later on Nov 5 indicating I had cited the wrong piece of legis
 
 Email from Rick Hodson on 2016-11-10. He is working with various parts of the county (payroll and personnel) to find how to best process the request. I replied back indicating that job description and first-and-last date of employment can be excluded if it would expedite the request.
 
+Heard back on 2016-11-16 from Rick. It looks like they can send the data on a disc for five dollars plus postage. I responded that I would pay for postage and asked them about how/when they wanted to be payed.
+
 # Cook County #
 Sent a data request to Cook County through a form on their website on 2016-11-05.
 
