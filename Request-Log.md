@@ -1,3 +1,6 @@
+# University of Minnesota #
+After a short conversation with Joe Konstan, I was directed towards Jon Steadland (jsteadla@umn.edu) as a potential person to contact. I sent an email on 2016-11-16 to Jon describing mnpay and asking if he would have some time to talk about getting the University to participate in this aspect of government transparency. 
+
 # Minnesota State #
 These were collected directly from the Minnesota state website.
 
