@@ -18,6 +18,8 @@ Email from Rick Hodson on 2016-11-10. He is working with various parts of the co
 
 Heard back on 2016-11-16 from Rick. It looks like they can send the data on a disc for five dollars plus postage. I responded that I would pay for postage and asked them about how/when they wanted to be payed.
 
+On 2016-11-17 Rick responded saying that he would get me a final cost once the disc is shipped to him. I can then send and check and advise him on where to mail it.
+
 # Cook County #
 Sent a data request to Cook County through a form on their website on 2016-11-05.
 
