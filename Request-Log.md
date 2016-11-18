@@ -2,7 +2,9 @@
 Kate emailed Human resources (hrinformation@duluthmn.gov) on 2016-11-16.
 
 # University of Minnesota #
-After a short conversation with Joe Konstan, I was directed towards Jon Steadland (jsteadla@umn.edu) as a potential person to contact. I sent an email on 2016-11-16 to Jon describing mnpay and asking if he would have some time to talk about getting the University to participate in this aspect of government transparency. 
+After a short conversation with Joe Konstan, I was directed towards Jon Steadland (jsteadla@umn.edu) as a potential person to contact. I sent an email on 2016-11-16 to Jon describing mnpay and asking if he would have some time to talk about getting the University to participate in this aspect of government transparency.
+
+I gave Jon a call ((612)626-5148) after hearing no response back. I left him a message with my contact info asking him if he had given the matter any more thought and to respond to my email or give me a call back.
 
 # Minnesota State #
 These were collected directly from the Minnesota state website.
