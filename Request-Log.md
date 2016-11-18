@@ -28,6 +28,8 @@ Got a response back from Molly Hicken (molly.hicken@co.cook.mn.us) with Jeff Cad
 I heard back from Molly Hicken on 2016-11-15. She reported back from Jeff Cadwell:
 > We believe that it would take 2 hours to pull the readily available data for current and past employees. We would have all data requested readily available for current employees. We would have less data readily available for historical employee information.  The cost for 2 hours of staff time to access and compile the information would be $40.00 We could have this data available in 7-10 days.
 
+I emailed her back on 2016-11-18 asking if it would reduce the time required by focusing just on current employees. I also indicated who we are and what the data would be used for, as well as our interest in working with the data sets they have readily available as to avoid them having to spend extra time and incurring extra expense. 
+
 # Lake County #
 Sent a data request to Cammie Young (cammie.young@co.lake.mn.us) on 2016-11-7. There was no one clear person to contact so this may involve some bouncing around to get the correct person.
 
