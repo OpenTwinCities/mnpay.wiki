@@ -34,8 +34,7 @@ I'm writing to request electronic copies of the following pieces of information 
 - actual gross salary
 - job title
 - dept/division to which they report
-- job description, if easily available
-- date of first and last employment, if easily available
+- year
 
 
 Prior to filling this, please inform me of approximate costs that may be incurred.
