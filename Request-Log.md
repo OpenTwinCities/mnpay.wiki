@@ -9,6 +9,8 @@ I gave Jon a call ((612)626-5148) after hearing no response back. I left him a m
 I found this as a possible additional point of contact: 
 "For summary or trend data, contact Payroll Services, U of Minnesota Office of Human Resources, at 612-624-4585."
 
+2016-11-30: I emailed Jalayne Nottom (j-nott@umn.edu) asking for an extract of the 2016 payroll data from the UMN data warehouse. She was listed as the primary contact for payroll data on the data warehouse site.
+
 # Minnesota State #
 These were collected directly from the Minnesota state website.
 
