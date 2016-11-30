@@ -27,6 +27,8 @@ Heard back on 2016-11-16 from Rick. It looks like they can send the data on a di
 
 On 2016-11-17 Rick responded saying that he would get me a final cost once the disc is shipped to him. I can then send and check and advise him on where to mail it.
 
+2016-11-30 (KJS): Sent an email out to Rick to see if there are any updates on this since it has been a while since his last response.
+
 # Cook County #
 Sent a data request to Cook County through a form on their website on 2016-11-05.
 
