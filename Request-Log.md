@@ -1,3 +1,6 @@
+# We've moved #
+We are now tracking data requests through issues. See our [project page](https://github.com/OpenTwinCities/mnpay/projects/1)
+
 # City of Duluth #
 Kate emailed Human resources (hrinformation@duluthmn.gov) on 2016-11-16.
 
