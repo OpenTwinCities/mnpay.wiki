@@ -1,5 +1,5 @@
 # How do we get data? #
-[Minnesota statutes chapter 13](https://www.revisor.mn.gov/statutes/?id=13) makes Government data public unless there is a good reason for it to be private. In [13.43](https://www.revisor.mn.gov/statutes/?id=13.43)(1) it addresses personnel data specifically, declaring information such as name, salary, job title and more to be public.
+[Minnesota statutes chapter 13](https://www.revisor.mn.gov/statutes/?id=13) makes Government data public unless there is a good reason for it to be private. In [13.43\(1\)](https://www.revisor.mn.gov/statutes/?id=13.43) it addresses personnel data specifically, declaring information such as name, salary, job title and more to be public.
 
 Because of this law all we need to do is ask the right person, called the [responsible authority](https://www.revisor.mn.gov/statutes/?id=13.05). All government entities need to have one, it's just a matter of finding them. 
 
